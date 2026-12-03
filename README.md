@@ -1,16 +1,104 @@
-# React + Vite
+# 🎬 MovieVerse
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+MovieVerse is a responsive movie management web application built with React.js and Material UI. It allows users to explore movies and provides administrators with tools to manage movies and users.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### User Features
 
-## React Compiler
+- User registration and login
+- Browse available movies
+- Search and filter movies
+- Sort movies
+- User dashboard
+- User profile
+- Contact page
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Admin Features
 
-## Expanding the ESLint configuration
+- Admin dashboard
+- Add, edit, and delete movies
+- Manage user accounts
+- Manage user roles
+- Manage contact messages
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript (ES6+)
+- Material UI (MUI)
+- React Router
+- Context API
+- Local Storage
+- HTML5
+- CSS3
+- Vite
+
+## 🚀 Getting Started
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the application:
+
+```bash
+npm run dev
+```
+
+## 📸 Screenshots
+
+Coming soon.
+
+## 👨‍💻 Developer
+
+**Eyas Derar Hamed Dakhlallah**
+
+- GitHub: https://github.com/eyas2003
+- LinkedIn: https://www.linkedin.com/in/eyas-derar
+
+## 📄 About the Project
+
+This project was developed to demonstrate frontend development skills, component-based architecture, state management, routing, and responsive web design using React.js.
+
+## 📸 Project Screenshots
+
+### 🏠 Home Page
+![Home Page](screenshots/Home.png)
+
+### 🎬 Movies Page
+![Movies Page](screenshots/Movies.png)
+
+### ℹ️ About Page
+![About Page](screenshots/About.png)
+
+### 📩 Contact Page
+![Contact Page](screenshots/Contact.png)
+
+### 🔐 Login Page
+![Login Page](screenshots/Login.png)
+
+### 👤 User Profile
+![User Profile](screenshots/Profile.png)
+
+### 📊 User Dashboard
+![User Dashboard](screenshots/UserDashboard.png)
+
+## 🛠️ Admin Panel
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/AdminDashboard.png)
+
+### Movies Management
+![Movies Management](screenshots/AdminMovies.png)
+
+### Users Management
+![Users Management](screenshots/AdminUsers.png)
+
+### Messages Management
+![Messages Management](screenshots/AdminMessages.png)
+
+### Reviews Management
+![Reviews Management](screenshots/AdminReviews.png)
